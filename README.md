@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a Full Stack Software Engineer based in Sheikghat, Sylhet, Bangladesh with expertise in designing and developing high-performance web applications. Over the past 5+ years, I've specialized in building secure, maintainable systems for enterprise telecom and e-commerce clients.<br><br>Currently working on multi-tenant SaaS products and cloud-based solutions at Appifylab, where I leverage modern technologies like Next.js, AdonisJS, and AWS.
+I'm a Full Stack Software Engineer based in Bangladesh with expertise in designing and developing high-performance web applications. Over the past 5+ years, I've specialized in building secure, maintainable systems for enterprise telecom and e-commerce clients.<br><br>Currently working on multi-tenant SaaS products and cloud-based solutions at Appifylab, where I leverage modern technologies like Next.js, AdonisJS, and AWS.
 
 
 ## 🌐 Socials:
